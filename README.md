@@ -120,15 +120,7 @@ academic-management-system/
 
 ---
 
-## Contributors
 
-| Name | Role |
-|------|------|
-| [Your Name] | Development, Project Management |
-| [Member 2] | Development, Data Analysis |
-| [Member 3] | Development, Data Engineering |
-
----
 
 ## Submitted To
 
